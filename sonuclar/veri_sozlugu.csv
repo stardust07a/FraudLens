@@ -1,0 +1,33 @@
+Sütun,Açıklama,Tür,Aralık / kategoriler,Eksik %,Rol
+fraud_bool,"1 = dolandırıcılık, 0 = meşru",ikili,0 / 1,0.0,hedef
+income,Yıllık gelir (ondalık dilim),sayısal,0.1 – 0.9,0.0,öznitelik
+name_email_similarity,Ad ile e-posta adresinin benzerliği,sayısal,1.435e-06 – 1,0.0,öznitelik
+prev_address_months_count,Önceki adreste geçen ay,sayısal,5 – 383,71.3,öznitelik
+current_address_months_count,Şimdiki adreste geçen ay,sayısal,0 – 428,0.4,öznitelik
+customer_age,"Yaş, onluğa yuvarlanmış (hassas)",sayısal,10 – 90,0.0,öznitelik
+days_since_request,Başvurudan bu yana geçen gün,sayısal,4.037e-09 – 78.46,0.0,öznitelik
+intended_balcon_amount,Başvuruda aktarılan ilk tutar,sayısal,0.0001808 – 113,74.2,öznitelik
+payment_type,Ödeme planı (anonim kod),kategorik,"5 düzey: AA, AB, AC, AD, AE",0.0,öznitelik
+zip_count_4w,Aynı posta kodundan 4 haftadaki başvuru,sayısal,1 – 6700,0.0,öznitelik
+velocity_6h,Son 6 saatte saatlik ortalama başvuru,sayısal,-170.6 – 1.672e+04,0.0,öznitelik
+velocity_24h,Son 24 saatte saatlik ortalama başvuru,sayısal,1320 – 9507,0.0,öznitelik
+velocity_4w,Son 4 haftada saatlik ortalama başvuru,sayısal,2826 – 6995,0.0,öznitelik
+bank_branch_count_8w,Şubeye 8 haftadaki başvuru,sayısal,0 – 2385,0.0,öznitelik
+date_of_birth_distinct_emails_4w,Aynı doğum tarihli başvuranların 4 haftadaki e-posta sayısı,sayısal,0 – 39,0.0,öznitelik
+employment_status,"İstihdam durumu (anonim kod, hassas)",kategorik,"7 düzey: CA, CB, CC, CD, CE, CF, CG",0.0,öznitelik
+credit_risk_score,Bankanın iç risk puanı,sayısal,-170 – 389,0.0,öznitelik
+email_is_free,Ücretsiz e-posta sağlayıcısı,ikili,0 / 1,0.0,öznitelik
+housing_status,Konut durumu (anonim kod),kategorik,"7 düzey: BA, BB, BC, BD, BE, BF, BG",0.0,öznitelik
+phone_home_valid,Ev telefonu geçerli,ikili,0 / 1,0.0,öznitelik
+phone_mobile_valid,Cep telefonu geçerli,ikili,0 / 1,0.0,öznitelik
+bank_months_count,Varsa önceki hesabın yaşı (ay),sayısal,1 – 32,25.3,öznitelik
+has_other_cards,Aynı bankada başka kartı var,ikili,0 / 1,0.0,öznitelik
+proposed_credit_limit,Önerilen kredi limiti,sayısal,190 – 2100,0.0,öznitelik
+foreign_request,Başvuru yurt dışından,ikili,0 / 1,0.0,öznitelik
+source,Başvuru kanalı,kategorik,"2 düzey: INTERNET, TELEAPP",0.0,öznitelik
+session_length_in_minutes,Oturum süresi (dakika),sayısal,0.000872 – 85.9,0.2,öznitelik
+device_os,İşletim sistemi,kategorik,"5 düzey: linux, macintosh, other, windows, x11",0.0,öznitelik
+keep_alive_session,Oturumu açık tutma seçildi,ikili,0 / 1,0.0,öznitelik
+device_distinct_emails_8w,Cihazdan 8 haftada kullanılan farklı e-posta,sayısal,0 – 2,0.0,öznitelik
+device_fraud_count,Cihazla yapılmış dolandırıcılık,sayısal,0 – 0,0.0,dışarıda (hep 0)
+month,Başvuru ayı,sayısal,0 – 7,0.0,dışarıda (zaman)
