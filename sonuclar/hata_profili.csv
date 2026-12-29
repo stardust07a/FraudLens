@@ -1,0 +1,10 @@
+,doğru onay,kaçırılan dolandırıcılık,yanlış alarm,yakalanan dolandırıcılık
+customer_age,33.12,37.71,42.09,43.18
+credit_risk_score,127.36,147.9,187.75,203.36
+name_email_similarity,0.5,0.44,0.38,0.35
+zayif_iletisim,1.2,1.43,1.58,1.68
+has_other_cards,0.23,0.13,0.07,0.05
+keep_alive_session,0.59,0.47,0.28,0.23
+windows,0.24,0.45,0.65,0.73
+konut_BA,0.13,0.28,0.78,0.81
+onceki_adres_yok,0.7,0.88,0.95,0.96
